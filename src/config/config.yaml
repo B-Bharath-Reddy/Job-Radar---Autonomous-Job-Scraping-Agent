@@ -1,0 +1,51 @@
+# Job search configuration
+search:
+  roles:
+    - "Data Analyst"
+    - "Data Scientist"
+    - "Machine Learning Engineer"
+    - "AI Engineer"
+    - "Agentic AI Developer"
+  locations:
+    - "Remote"
+    - "Bangalore"
+    - "Hyderabad"
+  experience_years:
+    min: 0
+    max: 1
+  batch_eligibility: 2023
+  degree_background: "Mechanical Engineering"
+  # Time filter: only fetch jobs posted within this many hours
+  # Options: 24 (last day), 48 (2 days), 72 (3 days), 168 (7 days)
+  hours_old: 24
+
+# Filtering criteria
+filtering:
+  required_skills:
+    - Python
+    - Machine Learning
+    - Deep Learning
+  preferred_skills:
+    - Power BI
+    - LLMs (BERT, Mistral, QLoRA)
+    - Transformers & Attention Mechanisms
+    - RAG
+    - Object Detection (YOLO, R-CNN)
+    - Boosting Algorithms (XGBoost, LightGBM, CatBoost)
+    - Dimensionality Reduction (PCA, t-SNE, Autoencoders)
+    - LSTM
+    - GRU
+  exclude_keywords:
+    - "Senior"
+    - "Lead"
+    - "Manager"
+    - "Director"
+    - "3+ years"
+
+# Platforms to scrape
+platforms:
+  - indeed
+  - linkedin
+  - naukri
+  - zip_recruiter
+  - glassdoor

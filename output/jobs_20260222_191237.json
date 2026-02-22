@@ -1,0 +1,1017 @@
+{
+  "export_timestamp": "2026-02-22T19:12:37.961180",
+  "total_jobs": 72,
+  "jobs": [
+    {
+      "title": "Applied Scientist, International Machine Learning",
+      "company": "ADCI - Karnataka",
+      "location": "Bengaluru",
+      "salary": "INR 250,250 - 481,250 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041529823",
+      "description": "**DESCRIPTION**\n---------------\n\n\nDo you want to join an innovative team of scientists who use machine learning and statistical techniques to create state\\-of\\-the\\-art solutions for providing better value to Amazon’s customers? Do you want to build and deploy advanced ML systems that help optimize millions of transactions every day? Are you excited by the prospect of analyzing and modeling terabytes of data to solve real\\-world problems? Do you like to own end\\-to\\-end business problems/metrics and directly impact the profitability of the company? Do you like to innovate and simplify? If yes, then you may be a great fit to join the Machine Learning team for India Consumer Businesses.  \n\n  \n\nMachine Learning, Big Data and related quantitative sciences have been strategic to Amazon from the early years. Amazon has been a pioneer in areas such as recommendation engines, ecommerce fraud detection and large\\-scale optimization of fulfillment center operations. As Amazon has rapidly grown and diversified, the opportunity for applying machine learning has exploded. We have a very broad collection of practical problems where machine learning systems can dramatically improve the customer experience, reduce cost, and drive speed and automation. These include product bundle recommendations for millions of products, safeguarding financial transactions across by building the risk models, improving catalog quality via extracting product attribute values from structured/unstructured data for millions of products, enhancing address quality by powering customer suggestions  \n\n  \n\nWe are developing state\\-of\\-the\\-art machine learning solutions to accelerate the Amazon India growth story. Amazon India is an exciting place to be at for a machine learning practitioner. We have the eagerness of a fresh startup to absorb machine learning solutions, and the scale of a mature firm to help support their development at the same time. As part of the India Machine Learning team, you will get to work alongside brilliant minds motivated to solve real\\-world machine learning problems that make a difference to millions of our customers. We encourage thought leadership and blue ocean thinking in ML.  \n\n  \n\nKey job responsibilities  \n\nUse machine learning and analytical techniques to create scalable solutions for business problems  \n\nAnalyze and extract relevant information from large amounts of Amazon’s historical business data to help automate and optimize key processes  \n\nDesign, develop, evaluate and deploy, innovative and highly scalable ML models  \n\nWork closely with software engineering teams to drive real\\-time model implementations  \n\nWork closely with business partners to identify problems and propose machine learning solutions  \n\nEstablish scalable, efficient, automated processes for large scale data analyses, model development, model validation and model maintenance  \n\nWork proactively with engineering teams and product managers to evangelize new algorithms and drive the implementation of large\\-scale complex ML models in production  \n\nLeading projects and mentoring other scientists, engineers in the use of ML techniques  \n\n  \n\nAbout the team  \n\nInternational Machine Learning Team is responsible for building novel ML solutions that attack India first (and other Emerging Markets across MENA and LatAm) problems and impact the bottom\\-line and top\\-line of India business. Learn more about our team from https://www.amazon.science/working\\-at\\-amazon/how\\-rajeev\\-rastogis\\-machine\\-learning\\-team\\-in\\-india\\-develops\\-innovations\\-for\\-customers\\-worldwide\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* Experience programming in Java, C\\+\\+, Python or related language\n* Experience with SQL and an RDBMS (e.g., Oracle) or Data Warehouse\n\n**PREFERRED QUALIFICATIONS**\n----------------------------\n\n* Experience implementing algorithms using both toolkits and self\\-developed code\n* Have publications at top\\-tier peer\\-reviewed conferences or journals\n\n  \n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how\\-we\\-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.8,
+      "match_reasons": [
+        "Machine Learning is a required skill",
+        "Job description mentions using machine learning and analytical techniques",
+        "No experience level mentioned, but job title is Applied Scientist which can be entry-level",
+        "Company is open to innovative and fresh ideas, suitable for a fresher"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Stripe",
+      "location": "New York, United States",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4362490739",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Stripe",
+      "location": "",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4362335425",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Modeler / Data Analyst",
+      "company": "Merit Data And Technology",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-modeler-data-analyst-merit-data-and-technology-remote-4-to-15-years-120226014003",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-12T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Multrix",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-analyst-multrix-remote-1-to-2-years-220126503462",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Sr. Data Analyst",
+      "company": "Saviynt",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "nan nan - nan",
+      "url": "https://www.linkedin.com/jobs/view/4359733973",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": "2026-02-21T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "DataStage",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "salary": "nan nan - nan",
+      "url": "https://www.linkedin.com/jobs/view/4332572974",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Swiggy",
+      "location": "Bengaluru, India",
+      "salary": "INR 325,000 - 500,000",
+      "url": "https://www.naukri.com/job-listings-data-analyst-swiggy-bengaluru-1-to-6-years-190226014074",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-19T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Capgemini",
+      "location": "Bengaluru, India",
+      "salary": "nan nan - nan",
+      "url": "https://www.naukri.com/job-listings-data-analyst-capgemini-technology-services-india-limited-bengaluru-2-to-5-years-170226919510",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-17T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Oliver Wyman - Analyst (Power BI) - Hyderabad or Gurugram",
+      "company": "Oliver Wyman",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4359734839",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Analyst - CoRe Research & Insights (Private Equity) - Hyderabad",
+      "company": "Deloitte",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4309113449",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Anblicks Solutions",
+      "location": "Hybrid - Hyderabad, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-analyst-anblicks-solutions-hyderabad-4-to-6-years-200226009099",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Cognizant",
+      "location": "Hyderabad, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-analyst-cognizant-hyderabad-5-to-8-years-180226021106",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-18T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist (L5) , Performance Marketing",
+      "company": "Netflix",
+      "location": "",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4313094719",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Roku",
+      "location": "New York, NY",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4359751153",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Muverity",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-scientist-muverity-remote-5-to-6-years-160226504886",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-16T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Priacc Innovations",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-scientist-priacc-innovations-remote-3-to-7-years-160226508257",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-16T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "S2R_DNA_Python ML/Data Science_Q4_FY 26",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4367700245",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "HP",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4376316040",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Razorthink",
+      "location": "Bengaluru, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-scientist-razorthink-bengaluru-0-to-2-years-200226921572",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist-Artificial Intelligence",
+      "company": "IBM",
+      "location": "Bengaluru, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-3-to-7-years-200226912157",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Engineer 2- (SDET)",
+      "company": "Microsoft",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4344501847",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer 2",
+      "company": "C3 India Delivery Centre LLP (formerly known as Crowe Horwath IT Services LLP)",
+      "location": "",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4359792143",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist Shalini",
+      "company": "Logic Planet",
+      "location": "Hyderabad, Kolkata, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-scientist-shalini-logicplanet-it-services-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-8-to-14-years-200226504888",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-21T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist-Artificial Intelligence",
+      "company": "IBM",
+      "location": "Hyderabad, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-hyderabad-3-to-7-years-200226912154",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Engineer I",
+      "company": "Twitch",
+      "location": "San Francisco, CA",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4344081079",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Software Engineer",
+      "company": "Johnson Controls",
+      "location": "Milwaukee, WI",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4357042882",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Alignerr",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-machine-learning-engineer-alignerr-remote-20-to-25-years-200226501325",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Marktine",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-machine-learning-engineer-marktine-remote-3-to-8-years-160226508265",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-16T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Engineer 1",
+      "company": "Intuit",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4331964856",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI/ML Engineer",
+      "company": "Siemens",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4374958952",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer with Data engineering",
+      "company": "Ortseam Technologies",
+      "location": "Hybrid - Bengaluru, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-machine-learning-engineer-with-data-engineering-ortseam-technologies-bengaluru-3-to-8-years-210226009734",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-21T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "ASSOCIATE MACHINE LEARNING ENGINEER",
+      "company": "Wipro",
+      "location": "Bengaluru, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-associate-machine-learning-engineer-wipro-limited-bengaluru-1-to-3-years-100226925850",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-10T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Applied Scientist, Central Machine Learning",
+      "company": "ADCI - Karnataka",
+      "location": "Hyderābād",
+      "salary": "INR 250,000 - 500,000 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041531522",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Technical Specialist-Data Engg",
+      "company": "BirlaSoft",
+      "location": "Hyderābād",
+      "salary": "INR 630,000 - 1,000,000 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041468817",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Engineer 2- (SDET)",
+      "company": "Microsoft",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4344501847",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Engineer III (C++ Developer) - DSE Estimates",
+      "company": "FactSet",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4355219387",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Evigway Technologies",
+      "location": "Hyderabad, India",
+      "salary": "INR 1,200,000 - 1,400,000 (nan)",
+      "url": "https://www.naukri.com/job-listings-machine-learning-engineer-evigway-technologies-hyderabad-4-to-9-years-291124000171",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Associate Director - Machine Learning Engineer",
+      "company": "S&P Global Market Intelligence",
+      "location": "Hyderabad, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-associate-director-machine-learning-engineer-s-p-capital-iq-india-pvt-ltd-hyderabad-10-to-15-years-160226922828",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-16T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "SENIOR CYBER SECURITY ENGINEER/ARCHITECT - REMOTE IN CALIFORNIA",
+      "company": "University of California Office of the President",
+      "location": "Oakland, CA",
+      "salary": "USD 190,000 - 215,000 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041539592",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Mercury Insurance Services, LLC",
+      "location": "nan",
+      "salary": "USD 77,283 - 179,048 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041425620",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "FanDuel",
+      "location": "New York, NY",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4352219333",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist (L5) , Performance Marketing",
+      "company": "Netflix",
+      "location": "",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4313094719",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Engineer",
+      "company": "Bright Vision Technologies",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-ai-engineer-bright-vision-technologies-remote-3-to-5-years-100226501981",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-10T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Lead AI Engineer Gemini & Vertex AI",
+      "company": "Opplane",
+      "location": "Remote, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-lead-ai-engineer-gemini-vertex-ai-opplane-remote-2-to-5-years-090126501596",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Director- Product Management",
+      "company": "Capital One",
+      "location": "Bengaluru",
+      "salary": null,
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041246158",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Principal Associate - Fullstack Engineering",
+      "company": "Capital One",
+      "location": "Bengaluru",
+      "salary": null,
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041246189",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "HP",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4376316040",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "HP",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4376194938",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Engineer II - Agentic AI",
+      "company": "AMERICAN EXPRESS",
+      "location": "Bengaluru, India",
+      "salary": null,
+      "url": "https://www.naukri.com/job-listings-ai-engineer-ii-agentic-ai-american-express-india-bengaluru-2-to-7-years-210226501449",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-21T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Lead Engineer / AI Engineer",
+      "company": "Evnek",
+      "location": "Hyderabad, Chennai, India",
+      "salary": null,
+      "url": "https://www.naukri.com/job-listings-ai-lead-engineer-ai-engineer-evnek-hyderabad-chennai-bengaluru-5-to-10-years-200226921203",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Language Engineer, Artificial General Intelligence - Data Services",
+      "company": "ADCI HYD 16 SEZ",
+      "location": "Hyderābād",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041527006",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior ML Engineer (Databricks MLOps)",
+      "company": "Anblicks",
+      "location": "Hyderābād",
+      "salary": "INR 560,000 - 850,000 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041535075",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI & Machine Learning Engineer",
+      "company": "algoleap",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4356721432",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": "2026-02-21T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Full Stack Engineer - AI/ML – Partner Incentives",
+      "company": "Cisco",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4367677472",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Lead Engineer / AI Engineer",
+      "company": "Evnek",
+      "location": "Hyderabad, Chennai, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-ai-lead-engineer-ai-engineer-evnek-hyderabad-chennai-bengaluru-5-to-10-years-200226921203",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Agentic AI Engineer / Lead",
+      "company": "People Prime Worldwide",
+      "location": "Hyderabad, Pune, India",
+      "salary": "INR 950,000 - 1,800,000 (nan)",
+      "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-lead-people-prime-worldwide-hyderabad-pune-bengaluru-6-to-11-years-200226024345",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-20T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Software Engineer",
+      "company": "Johnson Controls",
+      "location": "Milwaukee, WI",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4357042882",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Engineer (Python, Gen AI)",
+      "company": "DHL",
+      "location": "Cyberjaya, Selangor, Malaysia",
+      "salary": null,
+      "url": "https://www.linkedin.com/jobs/view/4369110772",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Agentic AI Developer",
+      "company": "Macrosoft",
+      "location": "Remote, India",
+      "salary": null,
+      "url": "https://www.naukri.com/job-listings-agentic-ai-developer-macrosoft-it-solutions-india-remote-4-to-9-years-011025502762",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "AI Developer",
+      "company": "Infraveo Technologies",
+      "location": "Remote, India",
+      "salary": null,
+      "url": "https://www.naukri.com/job-listings-ai-developer-infraveo-technologies-remote-5-to-10-years-260625503477",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Developer - Junior",
+      "company": "Halliburton",
+      "location": "India",
+      "salary": "nan nan - nan",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041566808",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Software Development Manager, Alexa Devices - Alexa AI Developer Tech",
+      "company": "ADCI - Maharashtra",
+      "location": "India",
+      "salary": "nan nan - nan",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041531162",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Platform Engineer- SAP AI Core",
+      "company": "SAP",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "nan nan - nan",
+      "url": "https://www.linkedin.com/jobs/view/4321295851",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "HP",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "nan nan - nan",
+      "url": "https://www.linkedin.com/jobs/view/4376316040",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Developer Agentic AI",
+      "company": "S&P Global Market Intelligence",
+      "location": "Hybrid - Hyderabad, Gurugram, India",
+      "salary": "INR 2,500,000 - 3,250,000",
+      "url": "https://www.naukri.com/job-listings-senior-developer-agentic-ai-s-p-global-market-intelligence-hyderabad-gurugram-bengaluru-6-to-10-years-261125039364",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-12T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Agentic AI Developers",
+      "company": "Hucon Solutions",
+      "location": "Hyderabad, Chennai, India",
+      "salary": "nan nan - nan",
+      "url": "https://www.naukri.com/job-listings-senior-agentic-ai-developers-hucon-solutions-hyderabad-chennai-bengaluru-6-to-11-years-070226005522",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-07T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Staff Full Stack ServiceNow Platform Developer",
+      "company": "ServiceNow",
+      "location": "Hyderābād",
+      "salary": "INR 350,000 - 675,000 (yearly)",
+      "url": "https://www.glassdoor.com/job-listing/j?jl=1010041573112",
+      "description": null,
+      "platform": "glassdoor",
+      "posted_date": "2026-02-22T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer 2",
+      "company": "C3 India Delivery Centre LLP (formerly known as Crowe Horwath IT Services LLP)",
+      "location": "",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4359792143",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Full Stack Engineer - AI/ML – Partner Incentives",
+      "company": "Cisco",
+      "location": "Hyderabad, Telangana, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.linkedin.com/jobs/view/4367677472",
+      "description": null,
+      "platform": "linkedin",
+      "posted_date": null,
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Developer Agentic AI",
+      "company": "S&P Global Market Intelligence",
+      "location": "Hyderabad, Noida, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-senior-developer-agentic-ai-s-p-capital-iq-india-pvt-ltd-noida-hyderabad-gurugram-7-to-12-years-160226922808",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-16T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    },
+    {
+      "title": "Senior Agentic AI Developers",
+      "company": "Hucon Solutions",
+      "location": "Hyderabad, Chennai, India",
+      "salary": "nan nan - nan (nan)",
+      "url": "https://www.naukri.com/job-listings-senior-agentic-ai-developers-hucon-solutions-hyderabad-chennai-bengaluru-6-to-11-years-070226005522",
+      "description": null,
+      "platform": "naukri",
+      "posted_date": "2026-02-07T00:00:00",
+      "confidence_score": 0.3,
+      "match_reasons": [
+        "No job description available for evaluation"
+      ]
+    }
+  ]
+}
